@@ -1149,3 +1149,11 @@ function Navbar({ page, setPage, darkMode, setDarkMode }) {
   );
 }
 
+export default function App() {
+  return (
+    <>
+      <GlobalStyle />
+      <HomePage />
+    </>
+  );
+}
