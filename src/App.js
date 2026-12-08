@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect } from "react";
 
 const T = {
   beige:"#F5F0E8",cream:"#FDFAF5",sand:"#E8DFC8",earth:"#C4A882",bark:"#8B6B4A",
@@ -687,7 +687,6 @@ const ListingsPage = ({ setPage, setSelectedListing, searchData }) => {
    DETAIL PAGE
 ═══════════════════════════════════════════════════════════════════ */
 const DetailPage = ({ listing, setPage }) => {
-  const [nights, setNights] = useState(1);
   const l = listing || LISTINGS[0];
   const [activeImg, setActiveImg] = useState(0);
   const [showAll, setShowAll] = useState(false);
@@ -1146,14 +1145,5 @@ function Navbar({ page, setPage, darkMode, setDarkMode }) {
         </div>
       )}
     </nav>
-  );
-}
-
-export default function App() {
-  return (
-    <>
-      <GlobalStyle />
-      <HomePage />
-    </>
   );
 }
